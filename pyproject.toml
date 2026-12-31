@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bandlab-rescue"
+version = "0.2.0.5"
+description = "Automatically download and locally package BandLab songs for manual import into Tunio, Soundtrap, Lalaland, and DAWs"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+bandlab-rescue = "bandlab_rescue.app:main"
+bandlab-rescue-cli = "bandlab_rescue.cli:main"
+
+[tool.setuptools]
+packages = ["bandlab_rescue"]

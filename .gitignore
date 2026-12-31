@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+dist-source/
+sample/
+bandlab-rescue-launcher.log
+bandlab-rescue-build.log
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
